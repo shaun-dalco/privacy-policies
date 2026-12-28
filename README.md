@@ -5,6 +5,7 @@ Privacy policies for games by Shaun's Workshop, published at https://shaun-dalco
 | Game | Policy |
 |---|---|
 | Everdeep: Infinite Dungeon | https://shaun-dalco.github.io/privacy-policies/everdeep/ |
+| Evolution Protocol | https://shaun-dalco.github.io/privacy-policies/evolution-protocol/ |
 | FoldScape | https://shaun-dalco.github.io/privacy-policies/foldscape/ |
 | Road Train | https://shaun-dalco.github.io/privacy-policies/road-train/ |
 | Vaultfall | https://shaun-dalco.github.io/privacy-policies/vaultfall/ |

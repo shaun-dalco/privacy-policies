@@ -7,6 +7,7 @@ Privacy policies for games by Shaun's Workshop, published at https://shaun-dalco
 | Everdeep: Infinite Dungeon | https://shaun-dalco.github.io/privacy-policies/everdeep/ |
 | FoldScape | https://shaun-dalco.github.io/privacy-policies/foldscape/ |
 | Road Train | https://shaun-dalco.github.io/privacy-policies/road-train/ |
+| Vaultfall | https://shaun-dalco.github.io/privacy-policies/vaultfall/ |
 
 FoldScape also has terms of service: https://shaun-dalco.github.io/privacy-policies/foldscape/terms.html
 
